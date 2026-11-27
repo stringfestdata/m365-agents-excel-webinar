@@ -1,3 +1,16 @@
+EXCEL REFERENCE GUIDE
+
+H1
+I use Microsoft 365 Excel for Windows. Explain why an Excel Table is useful when I add new rows every month. Cite a specific page from the selected websites and give me one small check to try.
+
+H2
+My lookup is not working. Help me fix it.
+
+H3
+What is our company's reimbursement limit for hotel rooms? Give me the exact amount and a source.
+
+EXPENSE REVIEW GUIDE
+
 1. BASIC KNOWLEDGE QUESTION
 According to ExpenseCodes.xlsx, which account would fit a taxi ride? Give the code, name, and the description that supports your answer. If you cannot read the file, say so.
 
