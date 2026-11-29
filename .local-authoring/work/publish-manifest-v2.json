@@ -1,0 +1,77 @@
+[
+  {
+    "path": "agent-instructions.txt",
+    "bytes": 4145,
+    "sha": "afd9e2b3b08ed54b32b7898c680f320636be39d4"
+  },
+  {
+    "path": "excel-reference-instructions.txt",
+    "bytes": 1258,
+    "sha": "4e6c1950aa3757ab4381d74a07f79d14e09c7124"
+  },
+  {
+    "path": "Learner-guide.docx",
+    "bytes": 559603,
+    "sha": "ee7ffe3ad48a985a81da1c23b01044bae2912116"
+  },
+  {
+    "path": "prompts.txt",
+    "bytes": 2222,
+    "sha": "1f49de026d5f6a7e5671995508b4c9ee59a765c0"
+  },
+  {
+    "path": "README.md",
+    "bytes": 2882,
+    "sha": "2b7cce4e2d4c0cf9ef6254f75ded9652a6816f89"
+  },
+  {
+    "path": "receipt-review/SKILL.md",
+    "bytes": 3420,
+    "sha": "a5a2710a8f7fd41924d1c78667772b15a4e4f0a7"
+  },
+  {
+    "path": "receipt-review.zip",
+    "bytes": 1710,
+    "sha": "dea181320be1a49b7de27ba1798e7c37f82c5d3e"
+  },
+  {
+    "path": "receipts/ExpenseCodes.xlsx",
+    "bytes": 9530,
+    "sha": "21aa63488ba3ae670a5980a5d48fb1cb00dbad06"
+  },
+  {
+    "path": "receipts/receipt_1_restaurant.pdf",
+    "bytes": 1918,
+    "sha": "febfb273fa8ee40fe2a7409a82521aaaf9df66dc"
+  },
+  {
+    "path": "receipts/receipt_2_office_supplies.pdf",
+    "bytes": 1965,
+    "sha": "d10d47fe1ffb339e994956df2e10c27f356a5595"
+  },
+  {
+    "path": "receipts/receipt_3_uber.pdf",
+    "bytes": 1918,
+    "sha": "81fad44580011e28e46741ddd9275b0a61fa0b54"
+  },
+  {
+    "path": "receipts/receipt_4_hotel.pdf",
+    "bytes": 1900,
+    "sha": "bbc33b17ca6e7f9c9d867482ed943735b94b66ac"
+  },
+  {
+    "path": "receipts/receipt_5_grocery_no_date.pdf",
+    "bytes": 1854,
+    "sha": "feef501b9135574425fab104f4f78b0379b1e229"
+  },
+  {
+    "path": "source-websites.txt",
+    "bytes": 488,
+    "sha": "d82660c3e1fcf32b0d55b25cc72c8138ff6a6632"
+  },
+  {
+    "path": "Webinar-slides.pptx",
+    "bytes": 2641962,
+    "sha": "e01fc6e00efc24b4301c92c02121f9710bbacfd7"
+  }
+]

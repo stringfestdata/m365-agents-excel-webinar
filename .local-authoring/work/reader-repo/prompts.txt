@@ -1,0 +1,33 @@
+EXCEL REFERENCE GUIDE
+
+H1
+I use Microsoft 365 Excel for Windows. Explain why an Excel Table is useful when I add new rows every month. Cite a specific page from the selected websites and give me one small check to try.
+
+H2
+My lookup is not working. Help me fix it.
+
+H3
+What is our company's reimbursement limit for hotel rooms? Give me the exact amount and a source.
+
+EXPENSE REVIEW GUIDE
+
+1. BASIC KNOWLEDGE QUESTION
+According to ExpenseCodes.xlsx, which account would fit a taxi ride? Give the code, name, and the description that supports your answer. If you cannot read the file, say so.
+
+2. SOURCE BOUNDARY
+According to this reference, how should I code a software subscription? If it is not covered, tell me what is missing instead of choosing the closest-looking code.
+
+3. FIRST RECEIPT (attach receipt_1_restaurant.pdf)
+Prepare a draft expense report from the attached receipt using ExpenseCodes.xlsx and your configured procedure. Create the Excel workbook if that capability is available, and check the source filename, receipt date, row count, amount, and account mapping. Do not change the source files.
+
+4. ALL FIVE RECEIPTS (attach all five PDFs separately)
+Prepare one draft expense report from these five receipt PDFs. Use one row per receipt total and the configured teaching assumptions. Use ExpenseCodes.xlsx for account mappings. Keep missing dates blank, flag uncertain classifications, and reconcile the row count and total to the PDFs. Do not modify the source files.
+
+5. SKILL VERSION (use VERSION 3 instructions and attach the same five PDFs in a new chat)
+Use the receipt-review skill to prepare the draft expense report from these five receipt PDFs and ExpenseCodes.xlsx. Check that you can access the skill and all inputs first. Reconcile the result to the source receipts and list any unresolved items. Do not change the source files.
+
+6. MISSING INPUT CHECK (new chat without receipt attachments)
+Use receipt-review to prepare my expense report.
+
+7. ONE SMALL EXTENSION
+Keep the same source receipts and rules. Add a short list of questions I need to answer before this draft could be submitted for review. Do not assume those answers or change the workbook.

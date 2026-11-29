@@ -1,0 +1,578 @@
+[
+  {
+    "area": "authoring",
+    "file": "outputs\\eventbrite-copy.txt",
+    "bytes": 7172,
+    "sha256": "AD4AA7FD61C5F9D406277201A94A638AF8591E3C786B75D5707987C1577CC0A9"
+  },
+  {
+    "area": "authoring",
+    "file": "outputs\\eventbrite-cover-v2.png",
+    "bytes": 1248969,
+    "sha256": "EF7F52F4B6048BD1F19EED3998BFD7A90D4FCA8AEA5924EA962842F81188D3C1"
+  },
+  {
+    "area": "authoring",
+    "file": "outputs\\Learner-guide.docx",
+    "bytes": 559603,
+    "sha256": "4B60E07BF5FC854AAB6E6C6D876ADBEF04B2AE9754E9ABC5A084ED281F34F422"
+  },
+  {
+    "area": "authoring",
+    "file": "outputs\\Learner-guide.pdf",
+    "bytes": 627490,
+    "sha256": "66E7FE508A142D2DFDA7978268D4E4D8EBB6C4430C209B5AF8207D86C00DE22B"
+  },
+  {
+    "area": "authoring",
+    "file": "outputs\\m365-agents-excel-resources.zip",
+    "bytes": 3210177,
+    "sha256": "B7ABC20BE982AD2A56009076BDD415EAC27A99BD851B176C1238292FAF7D2ABC"
+  },
+  {
+    "area": "authoring",
+    "file": "outputs\\Webinar-slides.pptx",
+    "bytes": 2641962,
+    "sha256": "A8D96F33072A21ABF7F97EC710B227AA50F8B3C90FA81489405368E70835A79F"
+  },
+  {
+    "area": "authoring",
+    "file": "outputs\\stringfest-webinar-setup\\SKILL.md",
+    "bytes": 10464,
+    "sha256": "65D3425D5C08AD86F50AC93B9D9555E98157E41CEB9782281A5BFC5DAC6BB0C7"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\ap-source-files.json",
+    "bytes": 14499,
+    "sha256": "453873D537B2B385A92D56492371F168DF4FE258AF1F1C81E76E749B80A28252"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\build_assets.py",
+    "bytes": 15877,
+    "sha256": "89AF9B481F4A8CCB84F6096E2A371E3E36DA325ED7D9A5CE4EB42FA992918705"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\build_guide_v2.py",
+    "bytes": 21230,
+    "sha256": "D004B5FD323AA9FD5C128BB7714D661371F465C655CF6EA6B9486103E3C9C93E"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\build_slides_v2.cjs",
+    "bytes": 18872,
+    "sha256": "71606A67359D6B018C7CFC571C3AB2D83BA7C4A3E262B216F52FE244CF6F98C0"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\completion-checks.txt",
+    "bytes": 1802,
+    "sha256": "A6D03F2457E26B558AB2F978143675A03E222FDE68960EBA50DB6FD13148D20C"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\eventbrite-page-revised.html",
+    "bytes": 7374,
+    "sha256": "148FF869F07DA7FEC7D8EBC914BA48A6E77B67E4D68B061B369BAE9BBA29D6D7"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\finalize_slides_v2.mjs",
+    "bytes": 1271,
+    "sha256": "FC8021A7743B3B691009466FB5E06E49691A47B3D2919535A151C9FE805E7E40"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\inspect_sources.py",
+    "bytes": 1465,
+    "sha256": "15DB236C9E5E92B87A95B85906C1BDE13155EAEFC883270F4897703C20C56395"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\package_v2.py",
+    "bytes": 5301,
+    "sha256": "2418DCE68C684C48749052C5F947858A955D4942B12C4982E63D87EA277E3761"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\prepare_v2.py",
+    "bytes": 2581,
+    "sha256": "AC702DB35E3CCD05789DC19221158A92A01134995DEFD886AA297F4BE668A311"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\publish-files.json",
+    "bytes": 57178,
+    "sha256": "48CC64A39CE521335CA1ED7420F6D11C4B384000D25A0F3075D9BA4858B9A49A"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\publish-manifest-v2.json",
+    "bytes": 1913,
+    "sha256": "F40B0D8BD8D330D51190766026D11BBE3EA6B7B89F733F4D4B965703031D4CEE"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\render_guide.py",
+    "bytes": 434,
+    "sha256": "55455F244A6D5A756E56FBA5CDBA3AE037B2C44D3A3E665409CB1C9015D8465D"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\render_slides_v2.mjs",
+    "bytes": 852,
+    "sha256": "02176F9764E89BE758CC2AF47A759992B6A852A8CB4C67EAA974BF4A861A3CCE"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\repair_pptx_package.py",
+    "bytes": 849,
+    "sha256": "C5EBF61296122A570991D20F206EAF7F693284275D77C7EB41B1F8A8A9C63D85"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\reusable-cover-rule.md",
+    "bytes": 606,
+    "sha256": "9AAE6B6FE5C00A9C4CDA40BA8573B9E0A41459E4513770391A103B25ECFB8A0C"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\slide-notes-v2.json",
+    "bytes": 10160,
+    "sha256": "047DF9A408D9CF87A55149F9C6632C7F7F09DC9EF140706DC553693A30DAA220"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\slides-validation.json",
+    "bytes": 3842,
+    "sha256": "45C4F62D88EFB29F753F508B9184C286A39C21A65610525F2D3DC76165CF76BA"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\source-files.json",
+    "bytes": 26892,
+    "sha256": "0135EB5C309B68AAD1BA15DB4F9E99207D35C9C49C5D4B2126112BE70D2E37F0"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\Webinar-slides-draft.pptx",
+    "bytes": 2641962,
+    "sha256": "A8D96F33072A21ABF7F97EC710B227AA50F8B3C90FA81489405368E70835A79F"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\guide-renders\\page-01.png",
+    "bytes": 179136,
+    "sha256": "A8934B9BDE34BF42DA7A8C30958179C8A7FA5BAD66E0A80B5527822FACCB26F2"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\guide-renders\\page-02.png",
+    "bytes": 170384,
+    "sha256": "6A2D16AD835BC957CC488D242C43D67B3E7D99849EF461AEAF57F266F553D882"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\guide-renders\\page-03.png",
+    "bytes": 199052,
+    "sha256": "944BD6F45E6510ED25F784650A760D4FA9630E4D973136C32292576298F1DEF8"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\guide-renders\\page-04.png",
+    "bytes": 196743,
+    "sha256": "7D64547A0AB25E8D368AB639F9539147A81BF5EDC9FB4C9E9DB477A3EE5DD53A"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\guide-renders\\page-05.png",
+    "bytes": 160911,
+    "sha256": "A6CEFA7F2C901C4A41FCAD4F258F8D46C8DA9C1F507FE829C52032DF11D93DEF"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\guide-renders\\page-06.png",
+    "bytes": 150916,
+    "sha256": "584976BD1A986559F69EDE2E589BA07F524686BE30F359848F9E8F76B0893F3A"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\guide-renders\\page-07.png",
+    "bytes": 176303,
+    "sha256": "2419763561FA14D1E4DB5C1BAB0504E8139D2DD66C2477371D667ECC321B0803"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\guide-renders\\page-08.png",
+    "bytes": 179450,
+    "sha256": "205042D844EDD04F9BD214EAE63FFBFC213687CA6F40D38CA4EDB87148B74ABE"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\guide-renders\\page-09.png",
+    "bytes": 173686,
+    "sha256": "20B2A2F2CC68EBEDE0D9E901A7E500DA7B61E4B1692BFF853303EE886FC45A72"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\previous\\ap-review-source-prompts.txt",
+    "bytes": 1685,
+    "sha256": "CB68060AE7CFC81F2F507FED43F2B3AF040B36EC26A213F6AB1AAD40145CDA2B"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\previous\\ap-review-source-SKILL.md",
+    "bytes": 3753,
+    "sha256": "4AA244A8CCAC2B802B24A7E347FCD247D07D840AE382830B83F5F3F970D56807"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\previous\\demo-notes.md",
+    "bytes": 9652,
+    "sha256": "0317466B8A099CB9A3A1200FCCAD72FA17E7F33814B947A5498E186F05D73FE2"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\previous\\eventbrite-cover.png",
+    "bytes": 115143,
+    "sha256": "686A77B97F870C5CC220791EA029C43BC87B20552BA940E9F5FB53F08C59C68E"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\previous\\presenter-demo-notes.html",
+    "bytes": 59456,
+    "sha256": "93BA510323861E4D0CAE31E5959C1EA8AD1987230D37826896EA7E2EB09549FB"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\previous\\repo-demo-notes.md",
+    "bytes": 9568,
+    "sha256": "953DDDB76F6F395D41E16FA7B627BF0338B6B8ED0D91BC5EB18F4BD1C192B631"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\reader-repo\\agent-instructions.txt",
+    "bytes": 4145,
+    "sha256": "972F0E10008D985333CB8A315F3C34E8AFA7DB77A31099ADA68EE294513EE134"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\reader-repo\\excel-reference-instructions.txt",
+    "bytes": 1258,
+    "sha256": "9E4BFA74EFA146C2F46F72306DFFDF73959A63EF90882BF5B2271793F2B9F243"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\reader-repo\\Learner-guide.docx",
+    "bytes": 559603,
+    "sha256": "4B60E07BF5FC854AAB6E6C6D876ADBEF04B2AE9754E9ABC5A084ED281F34F422"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\reader-repo\\prompts.txt",
+    "bytes": 2222,
+    "sha256": "70819CD1EA79C3287F0E2D3CA33090F6FD93CF5D520248CA97B3CDC3A1000330"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\reader-repo\\README.md",
+    "bytes": 2882,
+    "sha256": "718785DC11B347CAB7061A187EAECCD5573F9E2A3879B2723B8A5F04F833D9C8"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\reader-repo\\receipt-review.zip",
+    "bytes": 1710,
+    "sha256": "EF93C9CAD4F95508349DD79C9460C1B6FDCBEADBAF2B82CB1FC1B4B08CEBB478"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\reader-repo\\source-websites.txt",
+    "bytes": 488,
+    "sha256": "9B508410507C657203C80DB09DE9187581680C6465C8A815D792D959ED74EDD1"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\reader-repo\\Webinar-slides.pptx",
+    "bytes": 2641962,
+    "sha256": "A8D96F33072A21ABF7F97EC710B227AA50F8B3C90FA81489405368E70835A79F"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\reader-repo\\receipt-review\\SKILL.md",
+    "bytes": 3420,
+    "sha256": "E5065D98292CF6D9E8F95529EE9667431BED582A4488A3017EB6780BBB9D8189"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\reader-repo\\receipts\\ExpenseCodes.xlsx",
+    "bytes": 9530,
+    "sha256": "FFD05E5A8C7D610753BF711EADAB0FA3EFE1BEC98F56E41612A029255103DB55"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\reader-repo\\receipts\\receipt_1_restaurant.pdf",
+    "bytes": 1918,
+    "sha256": "7A8CADD5AD7BDAD7D4984383B2F063A257DEFEC8E7E911C7120DABBD0C6FDB16"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\reader-repo\\receipts\\receipt_2_office_supplies.pdf",
+    "bytes": 1965,
+    "sha256": "28697FE9BAD298F54803AB535E8C3AAEEB15914D14D9066703125525AC1D3D34"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\reader-repo\\receipts\\receipt_3_uber.pdf",
+    "bytes": 1918,
+    "sha256": "9522BDA2B5E1404000D620D88ED020193B10CC8CF22FE9A9298FD795BD749A73"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\reader-repo\\receipts\\receipt_4_hotel.pdf",
+    "bytes": 1900,
+    "sha256": "B338D3A69155A14E8A4B58A8E91AEAEAC5FA9BA802B87DCEE51A1E9A51F41592"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\reader-repo\\receipts\\receipt_5_grocery_no_date.pdf",
+    "bytes": 1854,
+    "sha256": "F252D829EEBD92731E25E7A6B9FB0200AFBCB2327FCAFEECA674AA62044E054B"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\slide-renders\\slide-01.png",
+    "bytes": 1156311,
+    "sha256": "DD827BD181DACE9602ED96E3039E14D86A956BD4484AC9115F11E5612C7BCF2F"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\slide-renders\\slide-02.png",
+    "bytes": 61801,
+    "sha256": "69A3BAAB6DB4FEECA205679DDE9E2B40433C2DDC68BBABD0466D18CCD726DD3F"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\slide-renders\\slide-03.png",
+    "bytes": 48009,
+    "sha256": "0B26E2551F4982FBE9F7BAF4DB44E915F73B9A65FD4B52F70E262227A189042B"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\slide-renders\\slide-04.png",
+    "bytes": 48919,
+    "sha256": "CDBF78412F7597BE2E42003E54A8E39FC3CD19F2CE01030F83CBDEF4CAA8517A"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\slide-renders\\slide-05.png",
+    "bytes": 61516,
+    "sha256": "1744DBA3612BF5A4BF3E67536F5850285BC1844FDCA9007B7D0BDE016DE4A46D"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\slide-renders\\slide-06.png",
+    "bytes": 49058,
+    "sha256": "CDC44FE31E8B90E7F5F039D8854ECE8A57F0BFC3331AD88D73068A62DB243834"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\slide-renders\\slide-07.png",
+    "bytes": 52711,
+    "sha256": "9FAED6E452AAF02C878E1D5FF6613EC7B4650D30D54B569CC5B79D0810EF0C8C"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\slide-renders\\slide-08.png",
+    "bytes": 479140,
+    "sha256": "BF00DB5E95BB6305F478252E8857B235915C08B2922267674EAB128A51D5EC1F"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\slide-renders\\slide-09.png",
+    "bytes": 54469,
+    "sha256": "9A5836CF6258FBD16D6CDA05EC86820F1EA71CF2FA801A5DCC79FD05662236EC"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\slide-renders\\slide-10.png",
+    "bytes": 45904,
+    "sha256": "64D9768A9417BE007886715FB24AD9482BA5CA848152E9B0490FB8B3F725F2F0"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\slide-renders\\slide-11.png",
+    "bytes": 39768,
+    "sha256": "07B9A34C86AB5B84420026FA6B6698DFB27151C52C3148723E89F0BCBE578BF9"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\slide-renders\\slide-12.png",
+    "bytes": 93748,
+    "sha256": "F35C4E95AF62B92EA55E43539A9C963D5E5C984B8EF348FE021C61E718E8D31C"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\slide-renders\\slide-13.png",
+    "bytes": 62053,
+    "sha256": "8EE15A6F43C40E935BFA023FDF21AD3212B8BBBA26BB5B30118D973A7A4C4540"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\slide-renders\\slide-14.png",
+    "bytes": 44711,
+    "sha256": "707E4564853D2129FB05241EDDC0E194C2A07016461A195C00801E519D3C25E8"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\slide-renders\\slide-15.png",
+    "bytes": 51072,
+    "sha256": "20AC7C8E8FC391EE4C26DBA86218BF296D69AB18F6D5011047C5E379D0D49B46"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\v2-assets\\agent-details.png",
+    "bytes": 41011,
+    "sha256": "F21103CD7B4D2E0E585A19ADC5465774E9B29D2D585C749F59EF5C564B126417"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\v2-assets\\agent-home.png",
+    "bytes": 129980,
+    "sha256": "7D499660B47978C68A5C4AC6CF26C39772D98FDB5AC736EE2EC400A141C1DE90"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\v2-assets\\artwork.png",
+    "bytes": 1406109,
+    "sha256": "0ABD9CD239A822E6F7D4E6D6FF8550AE271617826663E540F574B4CAC81B47F6"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\v2-assets\\capabilities.png",
+    "bytes": 53792,
+    "sha256": "81B2D9022947A672F554E90D006EB09B6463072A96F06884EBE30D02E6FF46C1"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\v2-assets\\knowledge.png",
+    "bytes": 90725,
+    "sha256": "9FAEB7DAD0F4C6116AFF829F78142CCCC43FBC2787AB1BC01096CABD3E8634DD"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\v2-assets\\logo-trim.png",
+    "bytes": 6310,
+    "sha256": "ABBC335CBD05C189AACAFC85A5DA1BEABB61E808E27C07EF5DA1E2F6E05E754E"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\v2-assets\\official-logo.png",
+    "bytes": 29604,
+    "sha256": "7BE33D1AAEB8096FEFE50A25FC8480D82E0F134A25A64CAD9F1F1549B222FEB9"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\v2-assets\\skills-config.png",
+    "bytes": 167257,
+    "sha256": "38603BC44AB6DE8921E1BB5F9F48A3F2C0CA630AC08D32E6DE755D4976B2DC26"
+  },
+  {
+    "area": "authoring",
+    "file": "work\\v2-assets\\upload-receipts.png",
+    "bytes": 119374,
+    "sha256": "BB6386BFC7506D86F83615C4EA1F9D5293E6B765886B2C9B73997027924A0517"
+  },
+  {
+    "area": "learner",
+    "file": "agent-instructions.txt",
+    "bytes": 4145,
+    "sha256": "972F0E10008D985333CB8A315F3C34E8AFA7DB77A31099ADA68EE294513EE134"
+  },
+  {
+    "area": "learner",
+    "file": "excel-reference-instructions.txt",
+    "bytes": 1258,
+    "sha256": "9E4BFA74EFA146C2F46F72306DFFDF73959A63EF90882BF5B2271793F2B9F243"
+  },
+  {
+    "area": "learner",
+    "file": "Learner-guide.docx",
+    "bytes": 559603,
+    "sha256": "4B60E07BF5FC854AAB6E6C6D876ADBEF04B2AE9754E9ABC5A084ED281F34F422"
+  },
+  {
+    "area": "learner",
+    "file": "prompts.txt",
+    "bytes": 2222,
+    "sha256": "70819CD1EA79C3287F0E2D3CA33090F6FD93CF5D520248CA97B3CDC3A1000330"
+  },
+  {
+    "area": "learner",
+    "file": "README.md",
+    "bytes": 2882,
+    "sha256": "718785DC11B347CAB7061A187EAECCD5573F9E2A3879B2723B8A5F04F833D9C8"
+  },
+  {
+    "area": "learner",
+    "file": "receipt-review.zip",
+    "bytes": 1710,
+    "sha256": "EF93C9CAD4F95508349DD79C9460C1B6FDCBEADBAF2B82CB1FC1B4B08CEBB478"
+  },
+  {
+    "area": "learner",
+    "file": "source-websites.txt",
+    "bytes": 488,
+    "sha256": "9B508410507C657203C80DB09DE9187581680C6465C8A815D792D959ED74EDD1"
+  },
+  {
+    "area": "learner",
+    "file": "Webinar-slides.pptx",
+    "bytes": 2641962,
+    "sha256": "A8D96F33072A21ABF7F97EC710B227AA50F8B3C90FA81489405368E70835A79F"
+  },
+  {
+    "area": "learner",
+    "file": "receipt-review\\SKILL.md",
+    "bytes": 3420,
+    "sha256": "E5065D98292CF6D9E8F95529EE9667431BED582A4488A3017EB6780BBB9D8189"
+  },
+  {
+    "area": "learner",
+    "file": "receipts\\ExpenseCodes.xlsx",
+    "bytes": 9530,
+    "sha256": "FFD05E5A8C7D610753BF711EADAB0FA3EFE1BEC98F56E41612A029255103DB55"
+  },
+  {
+    "area": "learner",
+    "file": "receipts\\receipt_1_restaurant.pdf",
+    "bytes": 1918,
+    "sha256": "7A8CADD5AD7BDAD7D4984383B2F063A257DEFEC8E7E911C7120DABBD0C6FDB16"
+  },
+  {
+    "area": "learner",
+    "file": "receipts\\receipt_2_office_supplies.pdf",
+    "bytes": 1965,
+    "sha256": "28697FE9BAD298F54803AB535E8C3AAEEB15914D14D9066703125525AC1D3D34"
+  },
+  {
+    "area": "learner",
+    "file": "receipts\\receipt_3_uber.pdf",
+    "bytes": 1918,
+    "sha256": "9522BDA2B5E1404000D620D88ED020193B10CC8CF22FE9A9298FD795BD749A73"
+  },
+  {
+    "area": "learner",
+    "file": "receipts\\receipt_4_hotel.pdf",
+    "bytes": 1900,
+    "sha256": "B338D3A69155A14E8A4B58A8E91AEAEAC5FA9BA802B87DCEE51A1E9A51F41592"
+  },
+  {
+    "area": "learner",
+    "file": "receipts\\receipt_5_grocery_no_date.pdf",
+    "bytes": 1854,
+    "sha256": "F252D829EEBD92731E25E7A6B9FB0200AFBCB2327FCAFEECA674AA62044E054B"
+  }
+]

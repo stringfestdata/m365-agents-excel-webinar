@@ -1,0 +1,11 @@
+Webinar revision completed November 27, 2026.
+
+Eventbrite 2005553105326: public listing verified with undated 2160x1080 artistic cover, intact official logo, and slides/Word-guide format text. Square focal crop adjusted to preserve title/logo. Schedule unchanged: January 7, 2027, noon-12:45 p.m. Eastern.
+Attendee preview verified with https://social.stringfestanalytics.com/events and updated Word/PowerPoint/resource GitHub link.
+Calendar body revised, schedule and shared location preserved, no attendees or new online meeting.
+GitHub MCP published commit fbe35093c4f528ccb761263754b457b98e52b134. All 15 published file Git blob hashes match local manifest. ZIP exact contents verified; old primary Markdown guide removed. Unused AP-review source assets excluded.
+PPTX: 15 slides rendered and visually inspected; 15 presenter-note parts. Slide 11 labels corrected. Structural integrity, geometry, fonts, first-party import, and native table checks pass; receipt work/slides-validation.json.
+DOCX: nine pages exported through Microsoft Word and every page visually inspected. Five authentic tutorial screenshots plus logo. The only final change was replacing the inherited blue title border with brand red; final title page reopened and visually verified in Word.
+Cover: no date/time. Original logo pixels composited intact, retaining its design and aspect ratio. 2:1 public rendering verified.
+Standing rule present in global AGENTS.md, branding SKILL.md, and new installed stringfest-webinar-setup/SKILL.md. Installed/prepared skill hashes match. Metadata and scope checked.
+Prepared agent instructions and input controls do not establish a successful live run. Rehearse selected-site retrieval, generated Excel output, and skill execution in the presenting Microsoft 365 account before teaching.

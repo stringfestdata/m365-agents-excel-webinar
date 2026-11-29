@@ -1,0 +1,89 @@
+Microsoft 365 Agents for Excel: A Practical First Look
+
+SUMMARY
+See where Microsoft 365 agents fit in real Excel work, how to guide them, and when a simpler tool is the better choice.
+
+PUBLISHED OVERVIEW
+When is an agent actually worth building?
+
+If you use Excel at work, you've probably heard that your next assistant should be an "agent." Fair enough. But what does that buy you beyond a good prompt, a reusable skill, or a Power Query workflow that already does its job?
+
+Join George Mount of Stringfest Analytics for a free, 45-minute live session on Microsoft 365 Copilot agents for Excel users. We'll start with the idea of a very well-prepared chatbot, then look at what it takes to support more structured work with instructions, knowledge sources, and reusable skills.
+
+The goal is to leave with a clearer sense of what to build, what to check, and when an agent is worth the setup. We'll use practical examples drawn from my existing Excel and Copilot tutorials, with concise slides, live demonstrations, and resources you can revisit afterward.
+
+Professional development: come with a purpose
+
+I offer these sessions for professionals who are serious about improving their work and investing in their development. I bring my name, experience, and preparation; I ask you to bring your attention, a clear learning goal, and a willingness to put something into practice.
+
+Think of one recurring Excel, reporting, or document task before you join. You'll have opportunities to respond to short chat prompts and ask relevant questions. Following the demonstrations attentively is participation too; you don't need to narrate your work or keep up with every click.
+
+What we'll cover
+
+Declarative agents: what they are and why use one
+
+We'll unpack the terminology and the practical idea behind a prepared assistant: giving Copilot a defined job, instructions, and relevant knowledge. You'll see why a focused question-and-answer agent can be useful, even when it looks a lot like a glorified chatbot.
+
+Instructions and knowledge: giving the agent a useful starting point
+
+We'll look at how to describe the job, choose reference material, and set expectations for the answer. That includes grounding Excel help in selected, credible sources and checking whether the response actually supports its claims.
+
+From answering questions to supporting a workflow
+
+We'll explore the move toward structured work, such as using documents to prepare information for review. Receipt or expense-related tasks are one possible illustration. The focus is on the pieces that make the workflow useful, the output you need, and the checks that remain your responsibility.
+
+Skills: reusing a method instead of rewriting it
+
+We'll discuss how reusable skills can supply a more consistent procedure and output format, how they relate to agent instructions, and where the available Microsoft 365 tools support them.
+
+Choosing the right tool for the job
+
+An agent isn't the answer to every Excel problem. We'll compare the situations that call for an agent, a skill, an ordinary Copilot conversation, Power Query, or a native Excel feature. Repeatability, review effort, and the kind of result you need matter more than how impressive the demo looks.
+
+Who this is designed for
+
+This session is for people who build, analyze, review, or maintain Excel workbooks as part of their job. It will be especially useful if you:
+
+- Work in finance, operations, analytics, or reporting and have a recurring task you want to improve.
+- Have tried Copilot but keep supplying the same context or getting answers that are too generic.
+- Want an assistant to use relevant reference material and follow a clearer method.
+- Need to judge whether an agent deserves a place in your team's workflow.
+
+You should be comfortable using Excel for work. No coding or previous agent-building experience is required. Independent professionals and self-employed attendees are welcome.
+
+What this session is and isn't
+
+This is a practical introduction, a chance to inspect real workflows, and a preview of how I teach Excel and AI. There will be opportunities to follow along, but the session keeps moving and you can use the materials afterward.
+
+It isn't a beginner Excel class, a complete Copilot Studio development course, or a promise to build a production-ready automation in 45 minutes. Examples may change as Microsoft 365 features evolve. The learning goals and the emphasis on checking the work stay the same.
+
+Access, format, and resources
+
+- When: Thursday, January 7, 2027, 12:00-12:45 p.m. Eastern.
+- Where: Live online. Register to receive access through your Eventbrite attendee page.
+- Cost: Free to attend live.
+- Materials: Registered attendees can access the Word learner guide with screenshots, PowerPoint slides, and reusable exercise resources through their Eventbrite attendee page.
+
+To reproduce the agent-building demonstrations, you'll need a work or school account with access to Microsoft 365 Copilot Agent Builder and the relevant capabilities. Availability varies by license and organization settings. You are welcome to watch if you don't have that access.
+
+The presenter demonstrations will be recorded and may be edited into standalone learning videos. Please keep confidential information out of questions and shared examples.
+
+Why I offer these free sessions
+
+I want you to get something useful from the time we spend together, and I want you to see how I approach training before deciding whether to work with me further. These sessions introduce the workflows I teach in more depth through paid workshops, corporate training, and consulting.
+
+If your team is trying to make reporting more reliable, reduce repetitive spreadsheet work, or use Copilot more thoughtfully, explore Stringfest's Excel and Copilot training (https://stringfestanalytics.com/training/) or tell me what you're working on (https://stringfestanalytics.com/contact). I'll briefly explain the next steps toward the end. There is no purchase required to attend; come with a genuine interest in applying the material and going deeper when the fit is right.
+
+About your instructor
+
+George Mount is the founder of Stringfest Analytics, a Microsoft MVP for Excel, and the author of Advancing into Analytics and Modern Data Analytics in Excel, both published by O'Reilly. He has created Excel, analytics, and AI training for LinkedIn Learning and O'Reilly and works with organizations on practical Excel and Copilot training.
+
+His focus is helping professionals move beyond fragile workbooks and one-off fixes toward clearer, more reliable ways of working.
+
+Registration notes
+
+- Please register using your real name and a regular email address you monitor. Work email is preferred; a regular personal address is welcome.
+- Temporary or disposable addresses, duplicate registrations, and placeholder identities may be removed.
+- Set aside the 45 minutes and bring one concrete Excel or reporting challenge you'd like to think through.
+
+Register to join us live, and leave with one small next step you can apply to your own work.
